@@ -1,0 +1,39 @@
+:root{
+
+    /* Primary */
+
+    --primary:#2563EB;
+    --primary-light:#3B82F6;
+    --primary-dark:#1D4ED8;
+
+    /* Background */
+
+    --bg-dark:#0F172A;
+    --bg-secondary:#1E293B;
+    --bg-light:#F8FAFC;
+
+    /* Text */
+
+    --text-white:#FFFFFF;
+    --text-light:#E2E8F0;
+    --text-dark:#1E293B;
+
+    /* Accent */
+
+    --accent:#38BDF8;
+
+    /* Cards */
+
+    --card-bg:rgba(255,255,255,.10);
+
+    --card-border:rgba(255,255,255,.20);
+
+    /* Shadow */
+
+    --shadow:0 15px 40px rgba(0,0,0,.25);
+
+    /* Radius */
+
+    --radius:20px;
+
+}

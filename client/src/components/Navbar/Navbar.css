@@ -1,0 +1,48 @@
+.brand{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    text-decoration:none;
+    transition:all .35s ease;
+}
+
+.navbar-logo{
+    width:58px;
+    height:58px;
+    object-fit:contain;
+    transition:all .35s ease;
+}
+
+.brand-text{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.brand-text h5{
+    margin:0;
+    font-size:22px;
+    font-weight:800;
+    color:#0F172A;
+    transition:all .35s ease;
+}
+
+.brand-text small{
+    color:#64748B;
+    font-size:12px;
+    font-weight:600;
+}
+
+/* ---------- Hover Effects ---------- */
+
+.brand:hover .navbar-logo{
+    transform:rotate(-5deg) scale(1.08);
+}
+
+.brand:hover .brand-text h5{
+    color:#2563EB;
+}
+
+/*.brand:hover .brand-text small{
+    color:#2563EB;
+}*/
